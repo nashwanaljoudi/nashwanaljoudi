@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nachwan 👋
 
-<!--
-**nashwanaljoudi/nashwanaljoudi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate from the University of Wollongong in Dubai, specialising in Artificial Intelligence and Big Data. I'm based in Abu Dhabi and looking for machine learning, data science or AI roles from January 2027.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python, SQL, C++
+
+**ML and computer vision:** scikit-learn, OpenCV, MediaPipe, CNNs, RNNs, Transformers, GANs, reinforcement learning, NLP
+
+**Big data:** Hadoop, Spark/PySpark, Kafka, Hive, HBase
+
+**Tools:** Git, FastAPI
+
+## Projects
+
+**[ASL Sign Language Recognition](https://github.com/nashwanaljoudi/csci435-MainProject):** a real-time ASL letter recognition web app. It uses a 7-stage computer vision pipeline (CLAHE, HSV skin segmentation, MediaPipe landmarks, a Random Forest classifier and temporal smoothing).
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/nachwan-aljoudi)
